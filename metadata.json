@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Appointment System",
+  "description": "Modern hospital appointment management dashboard with futuristic UI, AI queue predictions, and chatbot helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
